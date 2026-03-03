@@ -5,4 +5,4 @@ Welcome to the godream_web wiki!
 
 | Integrantes| Correo | Rol |
 |------|-----|----|
-| Julian David Martinez Martinez | jmartinezm22@ucentral.edu.co | Desarrollador |
+| Julian David Martinez Martinez | juliand.martinez12@gmail.com | Desarrollador |
