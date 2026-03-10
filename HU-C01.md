@@ -5,7 +5,7 @@
 | Criterios de aceptación| * Al ingresar a la URL del sitio, se muestran los dos planes (500 Mbps y 1 Gbps) sin necesidad de hacer clic adicional. | 
 | | * Cada plan muestra nombre, velocidad, y un botón para seleccionarlo. | 
 | | * La página carga en menos de 3 segundos. | 
-| Mockups| ![crear_album](https://github.com/vinnikam/RepoBaseParqueo/assets/54365595/ff0ff6f2-7d04-4bce-824f-aa1e64a7f87d) | 
+| Mockups| <img width="700" height="427" alt="HU-C01" src="https://github.com/user-attachments/assets/e0250385-8945-46c1-928a-72d9522945cf" /> | 
 | Autor| @JulianMartinezzz| 
 
 ### Revisión 
