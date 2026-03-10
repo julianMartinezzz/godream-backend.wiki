@@ -1,3 +1,3 @@
 # Cliente solicita el servicio
 
-![Flujo 1 – Cliente solicita el servicio](https://github.com/user-attachments/assets/35303aa5-7c01-4f24-be91-ba8e5872402e)
+<img width="1287" height="832" alt="Flujo 1 – Cliente solicita el servicio" src="https://github.com/user-attachments/assets/a9f49fcc-abd8-4ae0-a1f0-9d7d2cc55d32" />
