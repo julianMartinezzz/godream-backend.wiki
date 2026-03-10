@@ -5,7 +5,7 @@
 | Criterios de aceptación| *   Al hacer clic en un plan, la página se desplaza suavemente hasta el formulario.| 
 | | *   El plan seleccionado aparece pre-marcado en el formulario.| 
 | | *   El formulario es visible completo en dispositivos móviles y escritorio- | 
-| Mockups| ![crear_album](https://github.com/vinnikam/RepoBaseParqueo/assets/54365595/ff0ff6f2-7d04-4bce-824f-aa1e64a7f87d) | 
+| Mockups| <img width="905" height="413" alt="HU-C03" src="https://github.com/user-attachments/assets/7ea4ed00-6839-4409-ae0a-463fd3fe48ff" /> | 
 | Autor| @JulianMartinezzz| 
 
 ### Revisión 
