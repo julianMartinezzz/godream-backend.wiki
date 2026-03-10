@@ -1,6 +1,6 @@
 ### GoDream – Plataforma Web para Distribuidor Autorizado GigaFibra
 ---
-**GoDream es una aplicación web diseñada para GoDream, distribuidor autorizado de GigaFibra en Bogotá, Colombia. La plataforma permite a los clientes conocer los planes de fibra óptica disponibles y solicitar el servicio en línea, mientras que el equipo interno gestiona los leads, asesores y el estado de las ventas desde un panel de administración.**
+*Aplicación web diseñada para GoDream, distribuidor autorizado de GigaFibra en Bogotá, Colombia. La plataforma permite a los clientes conocer los planes de fibra óptica disponibles y solicitar el servicio en línea, mientras que el equipo interno gestiona los leads, asesores y el estado de las ventas desde un panel de administración.**
 
 | Integrantes| Correo | Rol |
 |------|-----|----|
