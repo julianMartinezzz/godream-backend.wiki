@@ -18,9 +18,10 @@ Términos clave utilizados en este proyecto y su definición en el contexto de G
 | Estado de venta| Etapa en la que se encuentra una solicitud: Pendiente, En revisión, Aprobada, Rechazada, En instalación, Instalada.|
 | Comisión| Valor económico que GoDream paga a un asesor por cada venta completada (instalada) que le fue asignada.|
 | Asignación de venta| Acción manual del Admin que vincula una solicitud de cliente a un asesor específico.| 
-|AAA|BBB|
-|AAA|BBB|
-|AAA|BBB|
-|AAA|BBB|
-|AAA|BBB|
-
+|Panel de administración|Interfaz web de acceso restringido donde el Admin gestiona clientes, asesores, estados y comisiones.|
+|Portal del asesor|Interfaz web de acceso restringido para asesores. Solo lectura: ventas asignadas y comisiones.|
+|Landing page|Página principal pública del sitio, visible para cualquier visitante. Muestra los planes, precios y el formulario de solicitud.|
+|WhatsApp directo|Funcionalidad del panel que permite al Admin abrir un chat de WhatsApp con el cliente con un solo clic, usando el enlace https://wa.me/.|
+|Habeas Data|Ley 1581 de 2012 en Colombia que regula el tratamiento de datos personales. El sistema debe cumplir con esta norma.|
+|Dashboard|Vista resumen con indicadores clave del negocio (solicitudes del mes, aprobadas, rechazadas, etc.).|
+|Banner publicitario|Imagen o pieza gráfica que el Admin puede subir para mostrar en la landing page.|
