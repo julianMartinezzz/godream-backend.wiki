@@ -53,16 +53,16 @@ No requiere registro previo ni login.
 | Funcionalidad | Cliente | Asesor | Admin |
 |------|-----|-----|-----|
 | Ver landing page y planes | ✔ | ✔ | ✔ |
-| Enviar solicitud de servicio | A | A | A |
-| Login al sistema | A | A | A |
-| Ver sus ventas asignadas | A | A | A |
-| Ver sus comisiones | A | A | A |
-| Ver historial completo de clientes | A | A | A |
-| Asignar ventas a asesores | A | A | A |
-| Actualizar estado de ventas | A | A | A |
-| Gestionar asesores | A | A | A |
-| Ver resumen mensual de ventas | A | A | A |
-| Gestionar publicidad | A | A | A |
-| Contactar cliente por WhatsApp | A | A | A |
+| Enviar solicitud de servicio | ✔ | ✖ | ✖ |
+| Login al sistema | ✖ | ✔ | ✔ |
+| Ver sus ventas asignadas | ✖ | ✔ | ✔ |
+| Ver sus comisiones | ✖ | ✔ | ✔ |
+| Ver historial completo de clientes | ✖ | ✖ | ✔ |
+| Asignar ventas a asesores | ✖ | ✖ | ✔ |
+| Actualizar estado de ventas | ✖ | ✖ | ✔ |
+| Gestionar asesores | ✖ | ✖ | ✔ |
+| Ver resumen mensual de ventas | ✖ | ✖ | ✔ |
+| Gestionar publicidad | ✖ | ✖ | ✔ |
+| Contactar cliente por WhatsApp | ✖ | ✖ | ✔ |
 
 
