@@ -52,7 +52,7 @@ No requiere registro previo ni login.
 ## Resumen de Permisos
 | Funcionalidad | Cliente | Asesor | Admin |
 |------|-----|-----|-----|
-| Ver landing page y planes | A | A | A |
+| Ver landing page y planes | ✔ | ✔ | ✔ |
 | Enviar solicitud de servicio | A | A | A |
 | Login al sistema | A | A | A |
 | Ver sus ventas asignadas | A | A | A |
