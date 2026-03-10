@@ -62,10 +62,10 @@
 
 
 
-##  RF-07  | Compatibilidad
+##  RNF-07  | Compatibilidad
 | ID  | Requerimiento |
 |----|----|
-|RF-07.1  | La aplicación debe ser compatible con los navegadores Chrome, Firefox, Safari y Edge en sus versiones actuales. | 
-|RF-07.2  | El botón de WhatsApp debe usar el esquema de enlace estándar https://wa.me/ para garantizar compatibilidad en todos los dispositivos. |
+|RNF-07.1  | La aplicación debe ser compatible con los navegadores Chrome, Firefox, Safari y Edge en sus versiones actuales. | 
+|RNF-07.2  | El botón de WhatsApp debe usar el esquema de enlace estándar https://wa.me/ para garantizar compatibilidad en todos los dispositivos. |
 
 
