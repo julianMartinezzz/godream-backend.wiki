@@ -12,3 +12,7 @@
 
 # Admin gestiona publicidad
 <img width="1024" height="662" alt="Flujo 5 – Admin gestiona publicidad" src="https://github.com/user-attachments/assets/40752acb-6b4f-4ca9-a166-123e7529d37e" />
+
+# Estados de una Venta
+<img width="1287" height="832" alt="Estados de una Venta — Diagrama de Transiciones" src="https://github.com/user-attachments/assets/0177a351-8e8c-4b99-89e2-944b868565d3" />
+
