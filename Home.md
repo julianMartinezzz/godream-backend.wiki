@@ -5,4 +5,6 @@ Por otro lado tendra un apartado al que se accedera solo iniciando sesi√≥n, all√
 
 | Integrantes| Correo | Rol |
 |------|-----|----|
-| Julian David Martinez Martinez | juliand.martinez12@gmail.com | Desarrollador |
+| Julian David Martinez Martinez | jmartinezm22@ucentral.edu.co | Desarrollador |
+| Odin Santiago Arango Sanchez | Oarangos@ucentral.edu.co| Desarrollador |
+| Vinni |vinni9@gmail.com | Asesor |
