@@ -38,4 +38,9 @@ Crear una plataforma web que permita a los clientes de Bogotá conocer, seleccio
 | Precios | Diferenciados por estrato: 1-2-3 500 mbps (59.900) - 1 gbps (69.900) y 4-5-6 500 mbps (79.900) - 1 gbps (89.900) |
 | Proceso de validación | GigaFibra valida si el cliente aplica (sin deudas, cobertura)|
 
-
+## Tecnología (por definir por el equipo)
+* **Frontend:** por definir
+* **Backend:** por definir
+* **Base de datos:** por definir
+* **Almacenamiento de imágenes (cédulas):** por definir (servidor propio + envío a GigaFibra)
+* **Autenticación:** Login con roles (Admin / Asesor)
