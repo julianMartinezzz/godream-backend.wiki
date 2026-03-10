@@ -7,3 +7,7 @@
 
 # Mi Equipo
 <img width="959" height="438" alt="MiEquipoCaptura" src="https://github.com/user-attachments/assets/175aa371-081b-4061-aa83-0f2763785546" />
+
+# Pagos
+<img width="959" height="437" alt="pagosCaptura" src="https://github.com/user-attachments/assets/cfd82005-8e77-426e-a04a-b56e6e1d9705" />
+
