@@ -1,7 +1,7 @@
 ## Actores del Sistema
 El sistema contempla tres actores principales, cada uno con acceso y permisos diferenciados.
 
-## Cliente (Público General)}
+## Cliente (Público General)
 **Descripción:** Persona natural residente en Bogotá que visita la web para conocer los planes de GigaFibra y solicitar el servicio.
 No requiere registro previo ni login.
 
