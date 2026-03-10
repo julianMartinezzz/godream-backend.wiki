@@ -13,9 +13,9 @@ Crear una plataforma web que permita a los clientes de Bogotá conocer, seleccio
 * Formulario de solicitud del servicio para clientes (datos personales + cédula + plan).
 * Panel de administración para el dueño de GoDream:
 > * Gestión de asesores.
-* Historial de solicitudes de clientes.
-* Asignación de ventas a asesores.
-* Control de comisiones por asesor.
-* Seguimiento del estado de cada venta.
-* Resumen mensual de ventas.
+> * Historial de solicitudes de clientes.
+> * Asignación de ventas a asesores.
+> * Control de comisiones por asesor.
+> * Seguimiento del estado de cada venta.
+> * Resumen mensual de ventas.
 
