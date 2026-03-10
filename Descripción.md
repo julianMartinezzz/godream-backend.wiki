@@ -35,7 +35,7 @@ Crear una plataforma web que permita a los clientes de Bogotá conocer, seleccio
 | Relación | GoDream es distribuidor autorizado de GigaFibra |
 | Ciudad de operación | Bogotá, Colombia |
 | Planes disponibles | 500 Mbps y 1 Gbps (fibra óptica) |
-| Precios | Diferenciados por estrato: 1-2-3 (500 mbps (59.900) - 1gbps (69.900)) y 4-5-6 (500 mbps (79.900) - 1gbps (89.900)) |
+| Precios | Diferenciados por estrato: 1-2-3 500 mbps (59.900) - 1 gbps (69.900) y 4-5-6 500 mbps (79.900) - 1 gbps (89.900) |
 | Proceso de validación | GigaFibra valida si el cliente aplica (sin deudas, cobertura)|
 
 
