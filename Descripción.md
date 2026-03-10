@@ -27,5 +27,8 @@ Crear una plataforma web que permita a los clientes de Bogotá conocer, seleccio
 * Cobertura fuera de Bogotá.
 * App móvil nativa.
 
+## Contexto del Negocio
+
+**Elemento**   **Detalle**
 
 
