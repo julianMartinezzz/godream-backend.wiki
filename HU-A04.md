@@ -6,7 +6,7 @@
 | | *  Cada registro muestra: nombre, cédula, correo, teléfono, plan solicitado, fecha y estado actual.| 
 | | *    Puedo buscar por nombre, cédula o filtrar por estado.| 
 | | *     Puedo ver las fotos de cédula de un cliente haciendo clic en su registro.| 
-| Mockups| ![crear_album](https://github.com/vinnikam/RepoBaseParqueo/assets/54365595/ff0ff6f2-7d04-4bce-824f-aa1e64a7f87d) | 
+| Mockups| <img width="763" height="259" alt="HU-A04" src="https://github.com/user-attachments/assets/3822741a-d0e3-4df6-ab39-b249659042a6" /> | 
 | Autor| @JulianMartinezzz| 
 
 ### Revisión 
