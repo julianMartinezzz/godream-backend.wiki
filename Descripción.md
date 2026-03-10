@@ -6,4 +6,16 @@ Crear una plataforma web que permita a los clientes de Bogotá conocer, seleccio
 2. **Recolectar los datos necesarios** para que GigaFibra valide la aptitud del cliente (sin deudas, cobertura, etc.).
 3. **Centralizar la gestión de ventas** para que el administrador de GoDream controle asesores, comisiones y estados.
 4. **Ofrecer trazabilidad completa** de cada solicitud: desde que el cliente llena el formulario hasta que el servicio queda instalado.
+## Alcance
+**Incluido en esta versión (v1.0)**
+* Landing page pública con planes y precios diferenciados por estrato socioeconómico.
+* Espacio de publicidad gestionable por el administrador.
+* Formulario de solicitud del servicio para clientes (datos personales + cédula + plan).
+* Panel de administración para el dueño de GoDream:
+> * Gestión de asesores.
+* Historial de solicitudes de clientes.
+* Asignación de ventas a asesores.
+* Control de comisiones por asesor.
+* Seguimiento del estado de cada venta.
+* Resumen mensual de ventas.
 
