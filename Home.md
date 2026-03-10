@@ -1,7 +1,7 @@
-### GoDream WEB- Sistema para empresa de internet
+### GoDream – Plataforma Web para Distribuidor Autorizado GigaFibra
 ---
-**Plataforma web de publicidad y gestion de leads, empleados y ventas. Tendra como pantalla principal una pagina donde los usuarios podran ver los planes y publicidad de la compañis, adicionalmente podran dejar sus datos si estan interesados en el algun producto.
-Por otro lado tendra un apartado al que se accedera solo iniciando sesión, allí, se podra gestionar los leads, asignar ventas, monitorear ventas, pagos y visualizar estadisticas por mes.**
+**¿Qué es GoDream?
+GoDream es una aplicación web diseñada para GoDream, distribuidor autorizado de GigaFibra en Bogotá, Colombia. La plataforma permite a los clientes conocer los planes de fibra óptica disponibles y solicitar el servicio en línea, mientras que el equipo interno gestiona los leads, asesores y el estado de las ventas desde un panel de administración.**
 
 | Integrantes| Correo | Rol |
 |------|-----|----|
