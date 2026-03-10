@@ -20,4 +20,7 @@ Términos clave utilizados en este proyecto y su definición en el contexto de G
 | Asignación de venta| Acción manual del Admin que vincula una solicitud de cliente a un asesor específico.| 
 |AAA|BBB|
 |AAA|BBB|
+|AAA|BBB|
+|AAA|BBB|
+|AAA|BBB|
 
