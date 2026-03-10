@@ -6,7 +6,7 @@
 | | *   Puedo registrar un asesor con: nombre completo, correo, teléfono y contraseña inicial.| 
 | | *    El sistema valida que el correo no esté duplicado.| 
 | | *   Al crear el asesor, queda en estado "Activo" por defecto.| 
-| Mockups| ![crear_album](https://github.com/vinnikam/RepoBaseParqueo/assets/54365595/ff0ff6f2-7d04-4bce-824f-aa1e64a7f87d) | 
+| Mockups| <img width="956" height="277" alt="HU-A02" src="https://github.com/user-attachments/assets/4671257e-d57f-475c-a791-ac8ffac7bef3" /> | 
 | Autor| @JulianMartinezzz| 
 
 ### Revisión 
