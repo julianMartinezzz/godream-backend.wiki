@@ -28,6 +28,12 @@ Crear una plataforma web que permita a los clientes de Bogotá conocer, seleccio
 * App móvil nativa.
 
 ## Contexto del Negocio
+| Integrantes| Correo | Rol |
+|------|-----|----|
+| Julian David Martinez Martinez | jmartinezm22@ucentral.edu.co | Desarrollador |
+| Odin Santiago Arango Sanchez | Oarangos@ucentral.edu.co| Desarrollador |
+| Vinni |vinni9@gmail.com | Asesor |
+
 
 **Elemento**   **Detalle**
 Empresa operadora GoDream
