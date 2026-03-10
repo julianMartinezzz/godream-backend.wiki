@@ -9,7 +9,7 @@
 
 ##  RF-01  | Landing Page Pública 
 | ID  | Requerimiento |
-|----|-|
+|----|----|
 |RF-01.1  | El sistema debe mostrar la landing page al ingresar a la URL del sitio, sin requerir login. | 
 |RF-01.2  | La landing page debe mostrar los dos planes disponibles: 500 Mbps y 1 Gbps. |
 |RF-01.3  | El cliente debe poder seleccionar su estrato socioeconómico (1 al 6) para visualizar el precio correspondiente a su plan. |
