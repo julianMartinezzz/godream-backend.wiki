@@ -31,4 +31,5 @@
 | [HU-AS02  ](HU-AS02 ) | Ver mis ventas asignadas| s|Media| @julianMartinezzz|
 | [HU-AS03](HU-AS03) | Ver mis comisiones acumuladas| s|media| @julianMartinezzz|
 
+El método MoSCoW
 
