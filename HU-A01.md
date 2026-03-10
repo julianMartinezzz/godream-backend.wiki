@@ -6,7 +6,7 @@
 | | *   Al ingresar credenciales correctas, soy redirigido al panel de administración.| 
 | | *   Al ingresar credenciales incorrectas, se muestra un mensaje de error sin revelar cuál campo falló.| 
 | | *   La sesión expira después de un período de inactividad configurable.| 
-| Mockups| ![crear_album](https://github.com/vinnikam/RepoBaseParqueo/assets/54365595/ff0ff6f2-7d04-4bce-824f-aa1e64a7f87d) | 
+| Mockups| <img width="943" height="250" alt="HU-A01" src="https://github.com/user-attachments/assets/de6bcabd-19c5-4454-a20b-2f446e3ee6ce" /> | 
 | Autor| @JulianMartinezzz| 
 
 ### Revisión 
