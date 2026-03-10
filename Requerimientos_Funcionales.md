@@ -7,7 +7,7 @@
 
 
 
-| RF-01  | Landing Page Pública |
+##  RF-01  | Landing Page Pública 
 | ID  | Requerimiento |
 |----|-|
 |RF-001  | Gestionar Reserva de Clase. Permitir que un cliente con membresía activa pueda reservar un cupo en una clase, validando en tiempo real la disponibilidad para evitar el sobrecupo. | 
