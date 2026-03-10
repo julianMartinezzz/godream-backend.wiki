@@ -4,5 +4,5 @@
 | [HU-C02 ](HU-C02 ) | Ver el precio según mi estrato | s|Media| @Vinni |
 | [HU-C03 ](HU-C03 ) | Solicitar el servicio  | s|media| @Vinni |
 | [HU-C04](HU-C04) | Diligenciar mis datos para contratar el servicio | m|alta| @Vinni |
-
-PU= Talla de camisetas
+| [HU-C05](HU-C05) | Ver publicidad relevante en la página|xs|Baja| @Vinni |
+| [HU](HU) | disponibles  |xs|Baja| @Vinni |
