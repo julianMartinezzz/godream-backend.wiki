@@ -3,8 +3,8 @@
 | Nombre | Ver el precio según mi estrato | 
 | Descripción| Como cliente, quiero seleccionar mi estrato socioeconómico, para ver el precio real que me corresponde pagar.**  | 
 | Criterios de aceptación| *  Existe un selector de estrato visible (1 al 6) en la sección de planes.| 
-| | *  Al seleccionar estrato 1, 2 o 3, se muestra el precio A.1 y A.2 para el plan de 500 mgps y 1gbps.| 
-| | *  Al seleccionar estrato 4, 5 o 6, se muestra el precio B.1 y B.2 para el plan de 500 mgps y 1gbps. | 
+| | *  Al seleccionar estrato 1, 2 o 3, se muestra el precio A.1 y A.2 para el plan de 500 mbps y 1gbps.| 
+| | *  Al seleccionar estrato 4, 5 o 6, se muestra el precio B.1 y B.2 para el plan de 500 mbps y 1gbps. | 
 | | *   El precio se actualiza de forma inmediata sin recargar la página. | 
 | Mockups| ![crear_album](https://github.com/vinnikam/RepoBaseParqueo/assets/54365595/ff0ff6f2-7d04-4bce-824f-aa1e64a7f87d) | 
 | Autor| @JulianMartinezzz| 
