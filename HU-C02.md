@@ -6,7 +6,7 @@
 | | *  Al seleccionar estrato 1, 2 o 3, se muestra el precio A.1 y A.2 para el plan de 500 mbps y 1gbps.| 
 | | *  Al seleccionar estrato 4, 5 o 6, se muestra el precio B.1 y B.2 para el plan de 500 mbps y 1gbps. | 
 | | *   El precio se actualiza de forma inmediata sin recargar la página. | 
-| Mockups| ![crear_album](https://github.com/vinnikam/RepoBaseParqueo/assets/54365595/ff0ff6f2-7d04-4bce-824f-aa1e64a7f87d) | 
+| Mockups| <img width="705" height="407" alt="HU-C02" src="https://github.com/user-attachments/assets/c99bf573-ecfb-4a85-9816-121029616615" /> | 
 | Autor| @JulianMartinezzz| 
 
 ### Revisión 
