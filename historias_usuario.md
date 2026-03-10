@@ -32,25 +32,3 @@
 | [HU-AS03](HU-AS03) | Ver mis comisiones acumuladas| s|media| @Vinni |
 
 
-
-
-# Administrador (Dueño GoDream)
-| Código| Nombre |  PU | Prioridad|Responsable | 
-|-------------------------|--------|-------|-|----|
-| [HUC01](HUC01) | disponibles  |xs|Baja| @Vinni |
-| [HUC02 ](HUC02 ) | estrato | s|Media| @Vinni |
-| [HUC03 ](HUC03 ) | Solicitar | s|media| @Vinni |
-| [HUC04](HUC04) | Diligenciar  | m|alta| @Vinni |
-| [HUC05](HUC05) | relevante |xs|Baja| @Vinni |
-
-
-
-# Administrador (Dueño GoDream)
-| Código| Nombre |  PU | Prioridad|Responsable | 
-|-------------------------|--------|-------|-|----|
-| [HUC01](HUC01) | disponibles  |xs|Baja| @Vinni |
-| [HUC02 ](HUC02 ) | estrato | s|Media| @Vinni |
-| [HUC03 ](HUC03 ) | Solicitar | s|media| @Vinni |
-| [HUC04](HUC04) | Diligenciar  | m|alta| @Vinni |
-| [HUC05](HUC05) | relevante |xs|Baja| @Vinni |
-
