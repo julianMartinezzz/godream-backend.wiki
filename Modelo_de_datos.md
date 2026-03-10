@@ -21,4 +21,79 @@ Representa cada solicitud enviada por un cliente desde el formulario.
 | aceptacion_datos| Boolean| Si el cliente aceptó la política de datos|
 
 
-| aceptacion_datos| Boolean| Boolean|
+
+## Estados posibles:
+
+| Valor| Descripción|
+|------|-----|
+| PENDIENTE| Solicitud recibida, sin gestionar|
+| EN_REVISION| Enviada a GigaFibra para validación|
+| APROBADA| GigaFibra aprobó al cliente|
+| RECHAZADA| GigaFibra rechazó al cliente|
+| EN_INSTALACION| Proceso de instalación en curso|
+| INSTALADA| Servicio instalado y activo|
+
+
+
+## Asesor
+Representa a los vendedores registrados por el administrador.
+
+| Valor| Tipo| Descripción|
+|------|-----|----|
+|id|UUID|Identificador único|
+|nombre_completo|String|Nombre completo del asesor|
+|correo|String|Correo (usado para login)|
+|telefono|String|Número de contacto|
+|password_hash|String|Contraseña encriptada|
+|estado|Enum|ACTIVO o INACTIVO|
+|fecha_registro|DateTime|Fecha de creación del registro|
+
+
+
+## Comisión
+Registra el valor de comisión de cada venta completada asignada a un asesor.
+
+| Valor| Tipo| Descripción|
+|------|-----|----|
+|id|UUID|Identificador único|
+|aasolicitud_id|FK → Solicitud|Venta asociada|
+|asesor_id|FK → Asesor|Asesor que la recibe|
+|valor|Decimal|Valor de la comisión en COP|
+|estado_pago|Enum|PENDIENTE o PAGADO|
+|fecha_pago|DateTime|Fecha en que se marcó como pagada (nullable)|
+
+
+
+## Admin
+Usuario único administrador del sistema.
+
+| Valor| Tipo| Descripción|
+|------|-----|----|
+|id|UUID|Identificador único|
+|correo|String|Correo de acceso|
+|password_hash|String|Contraseña encriptada|
+
+
+
+## Publicidad
+Banners o contenidos publicitarios mostrados en la landing page.
+
+| Valor| Tipo| Descripción|
+|------|-----|----|
+|id|UUID|Identificador único|
+|imagen_url|String|Ruta o URL del banner|
+|activo|Boolean|Si se muestra o no en la landing page|
+|fecha_subida|DateTime|Fecha en que se subió|
+
+
+
+## Plan
+Configura los planes y precios disponibles (gestionado por el Admin).
+
+| Valor| Tipo| Descripción|
+|------|-----|----|
+|id|UUID|Identificador único|
+|nombre|String|Ej: 500 Mbps, 1 Gbps|
+|precio_estrato_bajo|Decimal|Precio para estratos 1, 2, 3|
+|precio_estrato_alto|Decimal|Precio para estratos 4, 5, 6|
+|activo|Boolean|Si el plan se muestra en la landing page|
