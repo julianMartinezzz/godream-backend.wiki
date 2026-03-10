@@ -6,7 +6,7 @@
 | | * Cada plan muestra nombre, velocidad, y un botón para seleccionarlo. | 
 | | * La página carga en menos de 3 segundos. | 
 | Mockups| ![crear_album](https://github.com/vinnikam/RepoBaseParqueo/assets/54365595/ff0ff6f2-7d04-4bce-824f-aa1e64a7f87d) | 
-| Autor| @Vinni | 
+| Autor| @JulianMartinezzz| 
 
 ### Revisión 
 | Criterio| Comentario| Realizado por| Solucionado| 
