@@ -8,7 +8,7 @@
 | | *   No se puede enviar el formulario si algún campo obligatorio está vacío; se muestra un mensaje de error específico. | 
 | | *   Al enviar exitosamente, se muestra un mensaje de confirmación al cliente. | 
 | | *   El cliente debe aceptar la política de tratamiento de datos antes de enviar. | 
-| Mockups| ![crear_album](https://github.com/vinnikam/RepoBaseParqueo/assets/54365595/ff0ff6f2-7d04-4bce-824f-aa1e64a7f87d) | 
+| Mockups| <img width="905" height="413" alt="HU-C03" src="https://github.com/user-attachments/assets/453ab087-3247-4692-849f-2133b74d99a0" /> | 
 | Autor| @JulianMartinezzz| 
 
 ### Revisión 
