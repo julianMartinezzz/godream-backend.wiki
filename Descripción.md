@@ -18,4 +18,14 @@ Crear una plataforma web que permita a los clientes de Bogotá conocer, seleccio
 > * Control de comisiones por asesor.
 > * Seguimiento del estado de cada venta.
 > * Resumen mensual de ventas.
+* Portal de asesor (solo lectura): estado de sus ventas y comisiones acumuladas.
+* Acceso directo a WhatsApp del cliente desde el historial.
+
+**Fuera del alcance (v1.0)**
+* Integración automática con los sistemas internos de GigaFibra.
+* Pagos en línea.
+* Cobertura fuera de Bogotá.
+* App móvil nativa.
+
+
 
