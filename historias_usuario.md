@@ -1,8 +1,8 @@
 | Código| Nombre |  PU | Prioridad|Responsable | 
 |-------------------------|--------|-------|-|----|
-| [HU001](HU001) | Crear álbum  |xs|Baja| @Vinni |
-| [HU005](HU005) |  | s|Media| @Vinni |
-| [HU00N](HU00N) |  | s|media| @Vinni |
-| [HU00M](HU00M) |Listar clientes | m|alta| @Vinni |
+| [HU-C01](HU-C01) | Ver planes disponibles  |xs|Baja| @Vinni |
+| [HU-C02 ](HU-C02 ) | Ver el precio según mi estrato | s|Media| @Vinni |
+| [HU-C03 ](HU-C03 ) | Solicitar el servicio  | s|media| @Vinni |
+| [HU-C04](HU-C04) | Diligenciar mis datos para contratar el servicio | m|alta| @Vinni |
 
 PU= Talla de camisetas
