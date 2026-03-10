@@ -4,14 +4,16 @@
 |Ingeniero de RQ| Usuario Funcional | Revisado | Fecha |
 |-|-|-|-|
 |Julian Martinez|Odin Santiago|NO|02/27/2026|
-
+ 
 
 
 ##  RF-01  | Landing Page Pública 
 | ID  | Requerimiento |
 |----|-|
-|RF-001  | Gestionar Reserva de Clase. Permitir que un cliente con membresía activa pueda reservar un cupo en una clase, validando en tiempo real la disponibilidad para evitar el sobrecupo. | 
-|RF-002  | Registrar Pago de Mensualidad. Permitir que el personal administrativo registre el pago de la mensualidad de un cliente y que el sistema actualice automáticamente la fecha de vencimiento de su membresía. |
-|RF-003  | Generar Reporte de Ocupación. El sistema debe poder generar un reporte que muestre la ocupación de las clases en un rango de fechas, para optimizar los horarios. |
-|RF-004  | Registrar Asistencia a Clase. Permitir al instructor o administrador marcar la asistencia de un cliente a una clase en la que tenía una reserva previa, para mantener un registro fiable. |
-
+|RF-01.1  | El sistema debe mostrar la landing page al ingresar a la URL del sitio, sin requerir login. | 
+|RF-01.2  | La landing page debe mostrar los dos planes disponibles: 500 Mbps y 1 Gbps. |
+|RF-01.3  | El cliente debe poder seleccionar su estrato socioeconómico (1 al 6) para visualizar el precio correspondiente a su plan. |
+|RF-01.4  | El sistema debe mostrar precio A para estratos 1, 2 y 3, y precio B para estratos 4, 5 y 6. Dependiendo el plan. |
+|RF-01.5  | Al hacer clic en un plan, la página debe desplazar al usuario hacia el formulario de solicitud sin recargar la página.|
+|RF-01.6  | La landing page debe incluir un espacio de publicidad visible, cuyo contenido es administrado por el Admin.|
+|RF-01.7  | La página debe incluir en la parte superior derecha un botón de Login para acceder al panel administrativo.|
