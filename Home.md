@@ -4,6 +4,6 @@
 
 | Integrantes| Correo | Rol |
 |------|-----|----|
-| Julian David Martinez Martinez | jmartinezm22@ucentral.edu.co | Desarrollador |
+| Julian David Martinez Martinez | juliand.martinez12@gmail.com | Desarrollador |
 | Odin Santiago Arango Sanchez | Oarangos@ucentral.edu.co| Desarrollador |
 | Vinni |vinni9@gmail.com | Asesor |
