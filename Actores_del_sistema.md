@@ -52,12 +52,17 @@ No requiere registro previo ni login.
 ## Resumen de Permisos
 | Funcionalidad | Cliente | Asesor | Admin |
 |------|-----|-----|-----|
-| Empresa operadora | GoDream |
-| Proveedor de internet | GigaFibra |
-| Relación | GoDream es distribuidor autorizado de GigaFibra |
-| Ciudad de operación | Bogotá, Colombia |
-| Planes disponibles | 500 Mbps y 1 Gbps (fibra óptica) |
-| Precios | Diferenciados por estrato: 1-2-3 500 mbps (59.900) - 1 gbps (69.900) y 4-5-6 500 mbps (79.900) - 1 gbps (89.900) |
-| Proceso de validación | GigaFibra valida si el cliente aplica (sin deudas, cobertura)|
+| Ver landing page y planes | A | A | A |
+| Enviar solicitud de servicio | A | A | A |
+| Login al sistema | A | A | A |
+| Ver sus ventas asignadas | A | A | A |
+| Ver sus comisiones | A | A | A |
+| Ver historial completo de clientes | A | A | A |
+| Asignar ventas a asesores | A | A | A |
+| Actualizar estado de ventas | A | A | A |
+| Gestionar asesores | A | A | A |
+| Ver resumen mensual de ventas | A | A | A |
+| Gestionar publicidad | A | A | A |
+| Contactar cliente por WhatsApp | A | A | A |
 
 
