@@ -1,3 +1,3 @@
-# Relaciones
-[Relaciones](Relaciones)
+[Tablas](Tablas)
+[Visual](Visual)
 
