@@ -5,7 +5,7 @@
 | Criterios de aceptación| * Veo el total acumulado de comisiones de mis ventas con estado "Instalada".| 
 | | *  El monto se actualiza automáticamente cuando una venta cambia a "Instalada".| 
 | | *  No puedo modificar los valores de comisión.| 
-| Mockups| ![crear_album](https://github.com/vinnikam/RepoBaseParqueo/assets/54365595/ff0ff6f2-7d04-4bce-824f-aa1e64a7f87d) | 
+| Mockups| Pendiente | 
 | Autor| @JulianMartinezzz| 
 
 ### Revisión 
