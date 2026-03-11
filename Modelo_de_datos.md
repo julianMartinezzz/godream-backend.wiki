@@ -1,4 +1,4 @@
- [Modelo Entidad Relación](Modelo_Entidad_Relacion)
+[Modelo Entidad-Relación](https://drive.google.com/file/d/1R0gpKiUZt4wv2WSc2qWNV-yh2WxrkkLg/view?usp=sharing)
 # Entidades
 ## Solicitud (Lead / Cliente)
 Representa cada solicitud enviada por un cliente desde el formulario.
