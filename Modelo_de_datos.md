@@ -1,5 +1,4 @@
-# Entidades
-[Visual](Visual)
+# Entidades  [Visual](Visual)
 ## Solicitud (Lead / Cliente)
 Representa cada solicitud enviada por un cliente desde el formulario.
 
