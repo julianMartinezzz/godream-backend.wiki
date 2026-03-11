@@ -9,7 +9,6 @@
 - [Requerimientos No Funcionales](Requerimientos_No_Funcionales)
 - [Historias de usuario](historias_usuario)
 - [Modelo de datos](Modelo_de_datos)
-- [Modelo Entidad-Relacion](Modelo_Entidad_Relacion)
 ***
 #### DISEÑO ####
 - [Prototipo](Prototipo)
