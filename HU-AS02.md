@@ -5,7 +5,7 @@
 | Criterios de aceptación| *  Solo veo las ventas que el Admin me ha asignado a mí.| 
 | | *  Cada venta muestra: nombre del cliente, plan, estado actual y fecha de asignación.| 
 | | *   No puedo ver ventas de otros asesores.| 
-| Mockups| ![crear_album](https://github.com/vinnikam/RepoBaseParqueo/assets/54365595/ff0ff6f2-7d04-4bce-824f-aa1e64a7f87d) | 
+| Mockups| Pendiente | 
 | Autor| @JulianMartinezzz| 
 
 ### Revisión 
