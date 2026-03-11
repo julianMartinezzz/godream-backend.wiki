@@ -6,7 +6,7 @@
 | | *  Se muestra el total acumulado por asesor según sus ventas con estado "Instalada".| 
 | | *    Puedo definir o editar el valor de comisión por venta.| 
 | | *   Puedo marcar el pago de comisiones a un asesor como "Pagado".| 
-| Mockups| ![crear_album](https://github.com/vinnikam/RepoBaseParqueo/assets/54365595/ff0ff6f2-7d04-4bce-824f-aa1e64a7f87d) | 
+| Mockups| Pendiente | 
 | Autor| @JulianMartinezzz| 
 
 ### Revisión 
