@@ -1,5 +1,6 @@
 #### GENERALIDADES ####
 - [Descripción](Descripción)
+- [Flujo de usuario](Flujo_de_usuario)
 - [Glosario](Glosario)
 ***
 #### ANALISIS ####
@@ -8,8 +9,6 @@
 - [Requerimientos No Funcionales](Requerimientos_No_Funcionales)
 - [Historias de usuario](historias_usuario)
 - [Modelo de datos](Modelo_de_datos)
-- [Flujo de usuario](Flujo_de_usuario)
-- [Glosario](Glosario)
 ***
 #### DISEÑO ####
 - [Prototipo](Prototipo)
