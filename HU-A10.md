@@ -6,7 +6,7 @@
 | | *  Puedo subir imágenes (banners) que se muestran en la landing page.| 
 | | *    Puedo eliminar o reemplazar un banner existente.| 
 | | *    Los cambios se reflejan en la landing page de forma inmediata o tras confirmación.| 
-| Mockups| ![crear_album](https://github.com/vinnikam/RepoBaseParqueo/assets/54365595/ff0ff6f2-7d04-4bce-824f-aa1e64a7f87d) | 
+| Mockups| Pendiente | 
 | Autor| @JulianMartinezzz| 
 
 ### Revisión 
