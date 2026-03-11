@@ -6,7 +6,7 @@
 | | *  Muestra: total de solicitudes, aprobadas, rechazadas, en proceso, instaladas.| 
 | | *    Puedo filtrar por mes y año.| 
 | | *   Los datos se muestran de forma visual (tarjetas o gráfico simple).| 
-| Mockups| ![crear_album](https://github.com/vinnikam/RepoBaseParqueo/assets/54365595/ff0ff6f2-7d04-4bce-824f-aa1e64a7f87d) | 
+| Mockups|Pendiente | 
 | Autor| @JulianMartinezzz| 
 
 ### Revisión 
