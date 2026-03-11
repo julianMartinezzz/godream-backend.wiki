@@ -5,7 +5,7 @@
 | Criterios de aceptación| *  Puedo iniciar sesión desde el mismo botón de Login de la landing page.| 
 | | *  Al ingresar, soy redirigido a mi portal (no al panel completo del Admin).| 
 | | *    No puedo acceder a secciones del panel de administración.| 
-| Mockups| ![crear_album](https://github.com/vinnikam/RepoBaseParqueo/assets/54365595/ff0ff6f2-7d04-4bce-824f-aa1e64a7f87d) | 
+| Mockups| Pendiente | 
 | Autor| @JulianMartinezzz| 
 
 ### Revisión 
