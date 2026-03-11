@@ -1,5 +1,6 @@
 #### GENERALIDADES ####
 - [Descripción](Descripción)
+- [Glosario](Glosario)
 ***
 #### ANALISIS ####
 - [Actores del sistemas](Actores_del_sistema)
