@@ -1,0 +1,1 @@
+[Modelo Entidad-Relación](https://drive.google.com/file/d/1R0gpKiUZt4wv2WSc2qWNV-yh2WxrkkLg/view?usp=sharing)
