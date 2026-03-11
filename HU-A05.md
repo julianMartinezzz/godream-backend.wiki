@@ -5,7 +5,7 @@
 | Criterios de aceptación| *  Cada registro en el historial tiene un botón con el ícono de WhatsApp.| 
 | | *  Al hacer clic, se abre WhatsApp (web o app) con el número del cliente pre-cargado.| 
 | | *    El enlace usa el formato https://wa.me/57XXXXXXXXXX.| 
-| Mockups| ![crear_album](https://github.com/vinnikam/RepoBaseParqueo/assets/54365595/ff0ff6f2-7d04-4bce-824f-aa1e64a7f87d) | 
+| Mockups| Pendiente | 
 | Autor| @JulianMartinezzz| 
 
 ### Revisión 
