@@ -6,7 +6,7 @@
 | | *  El sistema registra la fecha de asignación.| 
 | | *    Puedo reasignar una venta a otro asesor si es necesario.| 
 | | *    La venta asignada aparece en el portal del asesor correspondiente.| 
-| Mockups| ![crear_album](https://github.com/vinnikam/RepoBaseParqueo/assets/54365595/ff0ff6f2-7d04-4bce-824f-aa1e64a7f87d) | 
+| Mockups| Pendiente| 
 | Autor| @JulianMartinezzz| 
 
 ### Revisión 
