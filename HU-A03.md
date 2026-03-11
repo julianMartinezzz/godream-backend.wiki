@@ -5,7 +5,7 @@
 | Criterios de aceptación| *  Puedo cambiar el estado de un asesor de "Activo" a "Inactivo".| 
 | | *   Un asesor inactivo no puede iniciar sesión.| 
 | | *    Las ventas y comisiones del asesor inactivo siguen siendo visibles en el sistema.| 
-| Mockups| ![crear_album](https://github.com/vinnikam/RepoBaseParqueo/assets/54365595/ff0ff6f2-7d04-4bce-824f-aa1e64a7f87d) | 
+| Mockups| Pendiente | 
 | Autor| @JulianMartinezzz| 
 
 ### Revisión 
