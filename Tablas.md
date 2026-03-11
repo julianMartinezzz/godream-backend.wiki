@@ -1,4 +1,5 @@
 PLAN {
+
     uuid id PK
     string nombre
     decimal precio_estrato_bajo
@@ -7,6 +8,7 @@ PLAN {
 }
 
 SOLICITUD {
+
     uuid id PK
     string nombre_completo
     string numero_cedula
@@ -26,6 +28,7 @@ SOLICITUD {
 }
 
 ASESOR {
+
     uuid id PK
     string nombre_completo
     string correo
@@ -36,12 +39,14 @@ ASESOR {
 }
 
 ADMIN {
+
     uuid id PK
     string correo
     string password_hash
 }
 
 COMISION {
+
     uuid id PK
     uuid solicitud_id FK
     uuid asesor_id FK
@@ -51,6 +56,7 @@ COMISION {
 }
 
 HISTORIAL_ESTADO {
+
     uuid id PK
     uuid solicitud_id FK
     enum estado_anterior
@@ -60,6 +66,7 @@ HISTORIAL_ESTADO {
 }
 
 PUBLICIDAD {
+
     uuid id PK
     string imagen_url
     boolean activo
