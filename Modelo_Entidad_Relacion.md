@@ -1,3 +1,3 @@
 # Relaciones
-[HU-C01](HU-C01)
+[Relaciones](Relaciones)
 
