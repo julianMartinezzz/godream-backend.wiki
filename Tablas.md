@@ -72,12 +72,3 @@ PUBLICIDAD {
     boolean activo
     datetime fecha_subida
 }
-
-SOLICITUD }o--|| PLAN : "corresponde a"
-SOLICITUD }o--o| ASESOR : "asignada a"
-COMISION }o--|| SOLICITUD : "generada por"
-COMISION }o--|| ASESOR : "pertenece a"
-HISTORIAL_ESTADO }o--|| SOLICITUD : "registra cambios de"
-ADMIN ||--o{ SOLICITUD : "gestiona"
-ADMIN ||--o{ ASESOR : "administra"
-ADMIN ||--o{ PUBLICIDAD : "gestiona"
