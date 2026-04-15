@@ -22,13 +22,11 @@
 ##  RF-02  | Formulario de Solicitud del Servicio (Cliente)
 | ID  | Requerimiento |
 |----|----|
-|RF-02.1  | El formulario debe solicitar: nombre completo (tal como aparece en la cédula), número de cédula, correo electrónico y plan seleccionado. | 
-|RF-02.2  | El formulario debe permitir subir dos fotos de la cédula: cara frontal y cara posterior. |
+|RF-02.1  | El formulario debe solicitar: nombre, correo electrónico, celular y plan seleccionado. | 
 |RF-02.3  | El sistema debe validar que todos los campos obligatorios estén diligenciados antes de permitir el envío. |
-|RF-02.4  | El campo de nombre completo debe indicar explícitamente que debe coincidir con la cédula de ciudadanía. |
 |RF-02.5  | El plan seleccionado debe llegar pre-seleccionado en el formulario según el plan en el que hizo clic el cliente.|
 |RF-02.6  | Al enviar el formulario exitosamente, el sistema debe mostrar un mensaje de confirmación al cliente.|
-|RF-02.7  | Los datos del formulario y las fotos deben quedar almacenados en el servidor de GoDream y estar disponibles en el historial del Admin.|
+|RF-02.7  | Los datos del formulario deben quedar almacenados en el servidor de GoDream y estar disponibles en el historial del Admin.|
 
 
 
