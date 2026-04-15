@@ -7,7 +7,8 @@
 | | *   Al ingresar un ID de usuario que no existe, el sistema muestra un mensaje de error .| 
 | | *   Si algún campo está vacío, el sistema muestra un mensaje indicando qué campo falta.| 
 | | *   Los accesos registrados se pueden consultar en una tabla con ID, nombre, email, tipo, IP y fecha..| 
-| Mockups| <img width="943" height="250" alt="HU-A01" src="https://github.com/user-attachments/assets/de6bcabd-19c5-4454-a20b-2f446e3ee6ce" /> | 
+| Mockups| <img width="1122" height="560" alt="Captura de pantalla 2026-04-14 233033" src="https://github.com/user-attachments/assets/c58d8311-0294-46be-8c0c-61befaec9666" />
+ | 
 | Autor| @JulianMartinezzz| 
 
 ### Revisión 
